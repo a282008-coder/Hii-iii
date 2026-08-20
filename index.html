@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>For My Love 💗</title>
+  <style>
+    body {
+      background: #ffe6ef;
+      text-align: center;
+      font-family: Georgia, serif;
+      color: #6b3d50;
+      padding: 30px;
+    }
+
+    h1 {
+      color: #d6537c;
+    }
+
+    button {
+      background: #d6537c;
+      color: white;
+      border: none;
+      padding: 12px 20px;
+      border-radius: 20px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <h1>Just For You 💗</h1>
+
+  <p>Enter our secret password:</p>
+
+  <input type="password" id="password">
+  <button onclick="checkPassword()">Open 💌</button>
+
+  <div id="letter" style="display:none;">
+    <h2>my letter💗</h2>
+    <p>
+      Inime konjam distance irukkalam athellam paravala na epovum ipidiye thn una love panitey irupen Unna romba miss pannuve...🫂💗Nee en kooda illa na kooda, en heart la nee matum thaan irupa Take care of yourself, nalla sapdu, nalla thoongu, and always remember that someone here is loving and missing you every single day. 🥺❤️I'll miss you, I'll wait for you, and I'll love you always. Forever and always, it's us💎💋
+    </p>
+  </div>
+
+<script>
+function checkPassword() {
+  let password = document.getElementById("password").value;
+
+  if (password === "july 6 2024") {
+    document.getElementById("letter").style.display = "block";
+  } else {
+    alert("Wrong password 🥺");
+  }
+}
+</script>
+
+</body>
+</html>
